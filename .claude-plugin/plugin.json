@@ -1,0 +1,21 @@
+{
+  "name": "saleshandy",
+  "version": "1.0.0",
+  "description": "Saleshandy prospecting and enrichment for Claude Code — natural-language ICP search and one-shot lead enrichment, wired through the Saleshandy MCP server.",
+  "author": {
+    "name": "Saleshandy",
+    "email": "support@saleshandy.com"
+  },
+  "homepage": "https://www.saleshandy.com",
+  "repository": "https://github.com/saleshandy/saleshandy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "saleshandy",
+    "sales",
+    "outbound",
+    "prospecting",
+    "enrichment",
+    "lead-finder",
+    "mcp"
+  ]
+}
