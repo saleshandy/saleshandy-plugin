@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saleshandy": {
+      "type": "http",
+      "url": "https://mcp.saleshandy.com/claude/mcp"
+    }
+  }
+}
