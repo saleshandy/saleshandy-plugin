@@ -1,0 +1,22 @@
+{
+  "name": "saleshandy",
+  "version": "1.0.0",
+  "description": "Ask about your Saleshandy cold email sequences, stats, tasks and sending accounts, and find leads with Sage. Read-only.",
+  "author": {
+    "name": "Saleshandy",
+    "email": "support@saleshandy.com"
+  },
+  "homepage": "https://www.saleshandy.com",
+  "repository": "https://github.com/saleshandy/saleshandy-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.saleshandy.com/privacy-policy/",
+  "keywords": [
+    "saleshandy",
+    "sales",
+    "cold-email",
+    "outbound",
+    "sequences",
+    "lead-finder",
+    "mcp"
+  ]
+}
