@@ -7,21 +7,21 @@
   },
   "metadata": {
     "description": "Official Saleshandy plugins for Claude Code.",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "saleshandy",
       "source": "./",
-      "description": "Saleshandy prospecting and enrichment for Claude Code — natural-language ICP search and one-shot lead enrichment, wired through the Saleshandy MCP server.",
-      "version": "1.0.0",
+      "description": "Ask about your Saleshandy cold email sequences, stats, tasks and sending accounts, and find leads with Sage. Read-only.",
+      "version": "2.0.0",
       "category": "sales",
       "keywords": [
         "saleshandy",
         "sales",
+        "cold-email",
         "outbound",
-        "prospecting",
-        "enrichment",
+        "sequences",
         "lead-finder",
         "mcp"
       ],
