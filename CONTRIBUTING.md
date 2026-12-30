@@ -4,9 +4,7 @@ Thanks for your interest in improving the Saleshandy plugin for Claude Code. Thi
 
 ## Local development
 
-The plugin is plain Markdown — no TypeScript, no build step. Edit a command file under `commands/` (explicit slash-command surface) or a `skills/<name>/SKILL.md` file (natural-language, model-invoked surface) and it takes effect on the next invocation.
-
-Skills reference the corresponding command file as the workflow source of truth. When you change workflow logic, edit `commands/<name>.md` — the matching skill picks it up automatically because it instructs the model to read `${CLAUDE_PLUGIN_ROOT}/commands/<name>.md`. Update the skill's `description` only when trigger phrasing changes (e.g. you want it to fire on a new natural-language pattern).
+The plugin is plain Markdown — no TypeScript, no build step. Edit a `skills/<name>/SKILL.md` file and it takes effect on the next invocation.
 
 To install the plugin from a local checkout for testing, run from outside the repo:
 
